@@ -1,0 +1,27 @@
+CREATE TABLE Students
+(
+    StudentID INT PRIMARY KEY IDENTITY(1,1),
+    StudentName VARCHAR(50),
+    Age INT,
+    Gender VARCHAR(10),
+    Department VARCHAR(30),
+    Email VARCHAR(100)
+);
+
+CREATE TABLE Courses
+(
+    CourseID INT PRIMARY KEY IDENTITY(1,1),
+    CourseName VARCHAR(50),
+    Duration INT
+);
+
+CREATE TABLE Marks
+(
+    MarkID INT PRIMARY KEY IDENTITY(1,1),
+    StudentID INT,
+    CourseID INT,
+    Mark INT,
+    FOREIGN KEY (StudentID) REFERENCES Students(StudentID),
+    FOREIGN KEY (CourseID) REFERENCES Courses(CourseID)
+);
+

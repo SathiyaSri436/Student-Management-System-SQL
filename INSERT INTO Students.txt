@@ -1,0 +1,24 @@
+INSERT INTO Students
+(StudentName, Age, Gender, Department, Email)
+VALUES
+('Sathiya', 23, 'Female', 'AI & DS', 'sathiya@gmail.com'),
+('Arun', 22, 'Male', 'CSE', 'arun@gmail.com'),
+('Priya', 21, 'Female', 'ECE', 'priya@gmail.com'),
+('Kumar', 23, 'Male', 'IT', 'kumar@gmail.com'),
+('Divya', 22, 'Female', 'AI & DS', 'divya@gmail.com');
+
+INSERT INTO Courses (CourseName, Duration)
+VALUES
+('SQL', 3),
+('Python', 4),
+('C#', 3);
+
+INSERT INTO Marks (StudentID, CourseID, Mark)
+VALUES
+(1, 1, 90),
+(1, 2, 85),
+(2, 1, 75),
+(2, 3, 80),
+(3, 2, 95),
+(4, 1, 60),
+(5, 3, 88);

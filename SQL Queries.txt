@@ -1,0 +1,25 @@
+SELECT * FROM Students;
+
+SELECT * FROM Students
+WHERE Age > 21;
+
+UPDATE Students
+SET Email = 'newemail@gmail.com'
+WHERE StudentID = 1;
+
+SELECT MAX(Mark) AS HighestMark
+FROM Marks;
+
+SELECT Department, COUNT(*) AS TotalStudents
+FROM Students
+GROUP BY Department;
+
+SELECT
+    S.StudentName,
+    C.CourseName,
+    M.Mark
+FROM Students S
+INNER JOIN Marks M
+ON S.StudentID = M.StudentID
+INNER JOIN Courses C
+ON M.CourseID = C.CourseID;
